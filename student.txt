@@ -1,3 +1,4 @@
 students details
 name : AAA
 Dept : CSE
+sub : EOC
